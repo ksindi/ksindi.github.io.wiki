@@ -1,9 +1,9 @@
 # Relational Database Conventions
 
-Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)  
-Original authors: R. Robert Hentzel, Tim Hentzel
+_Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)_  
+_Original authors: R. Robert Hentzel, Tim Hentzel_
 
-[Sections](#sections):
+[Sections](#sections)
 
 -   [Tables](#tables)
 -   [Fields](#fields)
@@ -16,7 +16,7 @@ Original authors: R. Robert Hentzel, Tim Hentzel
 -   [Miscellaneous](#misc)
 -   [Documentation](#documentation)
 
-[Appendices](#appendices):
+[Appendices](#appendices)
 -   [Appendix A: Common Abbreviations/Acronyms](#appendix-a-common-abbreviationsacronyms)
 -   [Appendix R: Reserved Words](#appendix-r-reserved-words)
 -   [Appendix T: Sample Triggers](#appendix-t-sample-triggers)
@@ -30,8 +30,7 @@ Original authors: R. Robert Hentzel, Tim Hentzel
     each *significant* word in a table name should be uppercase. All
     other characters should be lowercase.
 -   Separate words in table names will be separated by underscores.
--   Table names will be restricted to 30 characters for portability
-    reasons.
+-   Table names will be restricted to 30 characters.
 -   Words reserved by common databases (Oracle, MySQL) may not be used
     as table names.
 -   Words may not be abbreviated unless the abbreviation is clear,
@@ -78,13 +77,12 @@ Original authors: R. Robert Hentzel, Tim Hentzel
 -   Field names will be singular nouns or verb phrases.
 -   Field names will be entirely lowercase.
 -   Separate words in field names will be divided by underscores.
--   Field names will be restricted to 30 characters for portability
-    reasons.
+-   Field names will be restricted to 30 characters.
 -   The names of fields intended for frequent use as the target of
     foreign keys will have their table name prepended, if a table name
     has not already been prepended.
--   Words reserved by common databases (Oracle, Informix, Sybase, SQL
-    Server) may not be used as field names.
+-   Words reserved by common databases (Oracle, MySQL) may not be used
+    as field names.
 -   Words may not be abbreviated unless the abbreviation is clear and is
     used consistently within the data model (See Appendix C).
 -   Surrogate keys will be named "id", probably with the table name
@@ -112,21 +110,16 @@ Original authors: R. Robert Hentzel, Tim Hentzel
     characters. This column should be uniquely indexed. Consider, for
     example, the following table:\
     ```sql
-        CREATE TABLE Department (
-            department_id NUMERIC(10,0) PRIMARY KEY,
-            code VARCHAR2(50) NOT NULL UNIQUE CHECK( (UPPER(code) = code) AND ( INSTR(code, ' ') = 0) ),
-            name VARCHAR2(100) NOT NULL UNIQUE
-        );
+    CREATE TABLE Department (
+        id NUMERIC(10,0) PRIMARY KEY,
+        code VARCHAR2(50) NOT NULL UNIQUE CHECK((UPPER(code) = code) AND (INSTR(code, ' ') = 0) ),
+        name VARCHAR2(100) NOT NULL UNIQUE
+    );
     ```
 
     Typical entries in the name field would include "Finance", "Human
     Resources", and "Engineering". Related code entries would include
-    "FINANCE", "HUMAN\_RESOURCES", and "ENGINEERING."
-
--   Note that by default the ER/win modeling tool does not allow fields
-    to have the same name even if they are in different tables. To
-    implement this standard correctly, change the appropriate model
-    property to "duplicate names allowed."
+    "FINANCE", "HUMAN\_RESOURCES", and "ENGINEERING".
 
 ### Identities
 
@@ -349,11 +342,11 @@ All foreign keys should be NOT NULL.
     non-standard database extensions.
 -   All data models should contain a table created as:
     ```sql
-        CREATE TABLE Model_Version(
-                model VARCHAR(64) NOT NULL,
-                version VARCHAR(64) NOT NULL,
-                PRIMARY KEY (model)
-        )
+    CREATE TABLE Model_Version(
+            model VARCHAR(64) NOT NULL,
+            version VARCHAR(64) NOT NULL,
+            PRIMARY KEY (model)
+    )
     ```
 
     which is kept up-to-date with the current version number. This will
