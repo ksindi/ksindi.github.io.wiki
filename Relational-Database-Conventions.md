@@ -290,8 +290,9 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 ## Normalization
 
 -   All data models should be in
-    [Boyce-Codd Normal Form](https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form);
-    BCNF is slightly stronger than Third Normal Form and, in most cases, is
+    [Boyce-Codd normal form](https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form);
+    BCNF is slightly stronger than
+    [Third normal Form](https://en.wikipedia.org/wiki/Third_normal_form) and, in most cases, is
     equivalent to it.
 -   Denormalization from this standard should be documented and
     justified.
