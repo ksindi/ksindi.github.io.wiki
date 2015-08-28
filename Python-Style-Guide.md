@@ -3,17 +3,20 @@
 This style follows the [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html); this document describes only those respects in which the style from what is laid out in that document.
 
 ## Summary
-- Python Language Rules
-  -  Imports: Import only modules and only by name __(no wildcard imports)__
-  -  Function Arguments: Pass positional arguments positionally and keyword arguments by keyword.
-- Python Style Rules
-- Programs are much easier to maintain when all files have a consistent style. Here is the canonical Python style.
-
--  Indentation: 4 spaces (**no tabs**)
--  Interpreter: either omitted or `#!/usr/bin/python`
--  Imports grouping, order and sorting: One per line, grouped and ordered by packages, sorted alphabetically
--  Naming: *`foo_bar.py` not `foo-bar.py`
-- When in doubt refer to Effective Python, PEP8, PyCharm or Clean Code
+-   Python Language Rules
+    -  Imports: Import only modules and only by name
+       (no wildcard imports)
+    -  Function Arguments: Pass positional arguments positionally
+       and keyword arguments by keyword.
+-   Python Style Rules
+-   Programs are much easier to maintain when all files have a
+    consistent style. Here is the canonical Python style.
+-   Indentation: 4 spaces (**no tabs**)
+-   Interpreter: either omitted or `#!/usr/bin/python`
+-   Imports grouping, order and sorting: One per line, grouped
+    and ordered by packages, sorted alphabetically
+-   Naming: *`foo_bar.py` not `foo-bar.py`
+-   When in doubt refer to Effective Python, PEP8, PyCharm or Clean Code
 
 ## Python Language Rules
 ### Imports
@@ -48,40 +51,53 @@ TODO
 
 ## `__doc__` strings 
 
-## Python 3 Compatability
-TODO
+## Python 3 Compatibility
+six vs. futures
 
 ## Unit tests
 
 ## Python Style Rules
 
-## Use __all__ to surface modules
+## Exceptions
 
-### Indentation
+## Use `__all__` to surface module classes
+
+## Indentation
+
+## Getters and setters: don't
 
 Indent your code blocks with 4 spaces.
 
 ## Naming
 
-### Names to avoid[](#Names_to_avoid)
+### Names to avoid
 
 -   single character names, except for counters or iterators
 -   dashes (`-`) in any package/module name
--   `__double_leading_and_trailing_underscore__` names (reserved by Python)
+-   `__double_leading_and_trailing_underscore__` names
+    (reserved by Python)
 
-### Naming convention[](#Naming_convention)
+### Naming convention
 
-*Note that some naming conventions differ from [PEP8](http://www.python.org/dev/peps/pep-0008/) and instead follow the original Google Python Style guide from which this style guide originated.*
-
--   "Internal" means internal to a module or protected or private within a class.
--   Prepending a single underscore (`_`) has some support for protecting module variables and functions (not included with `import * from`).
--   Prepending a double underscore (`__`) to an instance variable or method effectively serves to make the variable or method private to its class (using name mangling).
--   Place related classes and top-level functions together in a module. Unlike Java, there is no need to limit yourself to one class per module. However, make sure the classes and top-level functions in the same module have [high cohesion](http://en.wikipedia.org/wiki/Cohesion_(computer_science)).
+-   "Internal" means internal to a module or protected or
+    private within a class.
+-   Prepending a single underscore (`_`) has some support for
+    protecting module variables and functions (not included
+    with `import * from`).
+-   Prepending a double underscore (`__`) to an instance variable
+    or method effectively serves to make the variable or method
+    private to its class (using name mangling).
+-   Place related classes and top-level functions together in a
+    module. Unlike Java, there is no need to limit yourself to one
+    class per module. However, make sure the classes and top-level
+    functions in the same module have
+    [high cohesion](http://en.wikipedia.org/wiki/Cohesion_(computer_science)).
 -   Use `CapWords` for class names, but `lower_with_under.py` for module names.
 
 ### Naming examples
 
 |**Type**|**Public**|**Internal**|
+|--------|----------|------------|
 |*Packages*|`lower_with_under`||
 |*Modules*|`lower_with_under`|`_lower_with_under`|
 |*Classes*|`CapWords`|`_CapWords`|
@@ -93,5 +109,3 @@ Indent your code blocks with 4 spaces.
 |*Method Names*<sup>\*</sup>|`firstLowerCapWords()`|`_firstLowerCapWords()` *(protected)* or `__firstLowerCapWords()` *(private)*|
 |*Function/Method Parameters*|`lower_with_under`||
 |*Local Variables*|`lower_with_under`||
-
-<sup>\*</sup> Consider just using [direct access to public attributes](/p/soc/wiki/PythonStyleGuide#Access_control) in preference to getters and setters, as function calls are expensive in Python, and `property` can be used later to turn attribute access into a function call without changing the access syntax.
