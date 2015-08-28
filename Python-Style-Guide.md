@@ -1,18 +1,14 @@
-__Placeholder__
+_Placeholder_
 
-Melange follows the [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html); this document describes only those respects in which Melange's style differs from what is laid out in that document.
+This style follows the [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html); this document describes only those respects in which the style from what is laid out in that document.
 
-The [SoC framework](/p/soc/wiki/SoCOverview), and [Melange web applications](/p/soc/wiki/MelangeIntro) built upon it, are implemented in Python (it is one of the programming language besides Java and Go which are currently supported by [Google App Engine](http://code.google.com/appengine/)). The Google Python Style Guide and these amendments to it are a list of dos and don'ts for Python contributions to the Melange project.
-
-Summary[](#Summary)
-===================
+# Summary
 
 Python Language Rules[](#Python_Language_Rules)
 -----------------------------------------------
 
-1.  [Imports](/p/soc/wiki/PythonStyleGuide#Imports): *Import only modules and only by name **(no wildcard imports)***
-2.  [Function Arguments](/p/soc/wiki/PythonStyleGuide#Function_Arguments): *Pass positional arguments positionally and keyword arguments by keyword.*
-3.  [Threading](/p/soc/wiki/PythonStyleGuide#Threading): ***For now, do not use** (but it is on its way as part of [issue 1596](https://code.google.com/p/soc/issues/detail?id=1596))*
+-  Imports: *Import only modules and only by name __(no wildcard imports)__*
+-  Function Arguments: *Pass positional arguments positionally and keyword arguments by keyword.*
 
 Python Style Rules[](#Python_Style_Rules)
 -----------------------------------------
