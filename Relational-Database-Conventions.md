@@ -17,9 +17,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   [Appendix R: Reserved Words](#appendix-r-reserved-words)
 -   [Appendix T: Sample Triggers](#appendix-t-sample-triggers)
 
-## Sections
-
-### Tables
+## Tables
 
 -   Table names will be singular nouns.
 -   The initial character of each table name and the first character of
@@ -68,7 +66,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     | Age\_of\_Emps | Bad:   | “of” should be capitalized and “Emps” is not clear |
 
 
-### Fields
+## Fields
 
 -   Field names will be singular nouns or verb phrases.
 -   Field names will be entirely lowercase.
@@ -117,7 +115,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     Resources", and "Engineering". Related code entries would include
     "FINANCE", "HUMAN\_RESOURCES", and "ENGINEERING".
 
-### Identities
+## Identities
 
 -   Surrogate keys will have an integral data type whose size is
     approximately 32 bits (INT for SQL Server, NUMBER(9,0) for Oracle).
@@ -198,7 +196,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     for different types of inheritance. They should be given 2- or
     3-digit codes as appropriate.
 
-### Integrity
+## Integrity
 
 -   All tables will have primary keys.
 -   All logical foreign key relationships will be created; if
@@ -244,7 +242,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
        value which, in most cases, will be '?', '???', or 'Unspecified'.
    -   All foreign keys should be NOT NULL.
 
-### Other Database Objects
+## Other Database Objects
 
 -   Views should follow the naming conventions for tables except that
     the morpheme "\_v" should be appended to the name (without altering
@@ -273,7 +271,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   User defined types should have "\_t" appended to their names.
 -   Stored procedures should have "\_sp" appended to their names.
 
-### Tracking
+## Tracking
 
 -   All tables should have fields named "inserted" and "updated" that
     contain the times at which each row was inserted and last updated.
@@ -289,7 +287,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     general code for a row that is currently valid and has no specified
     date of invalidation.
 
-### Normalization
+## Normalization
 
 -   All data models should be in
     [Boyce-Codd Normal Form](https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form);
@@ -298,7 +296,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   Denormalization from this standard should be documented and
     justified.
 
-### Design Best Practices
+## Design Best Practices
 
 -   Measurements
     -   When storing measurement information such as mass, length,
@@ -318,7 +316,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     -   The parent id of top-level entries should have their parent\_id
         set to the primary key.
 
-### Miscellaneous
+## Miscellaneous
 
 -   True is to be represented as +1, false as 0. In particular, note
     that Visual Basic takes true to be -1.
@@ -350,12 +348,10 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     absolutely necessary, table names should contain only alphanumeric
     characters and underscores.
 
-### Documentation
+## Documentation
 Not Available.
 
-## Appendices
-
-### Appendix A: Common Abbreviations/Acronyms
+## Appendix A: Common Abbreviations/Acronyms
 Document the use of any abbreviation when used for naming
 database objects no matter how common the usage.
 
@@ -377,8 +373,8 @@ database objects no matter how common the usage.
 Any standard measurement reductions such as "mi" for mile and
 "km" for kilometer.
 
-### Appendix R: Reserved Words
+## Appendix R: Reserved Words
 Not Available
 
-### Appendix T: Sample Triggers
+## Appendix T: Sample Triggers
 Not Available
