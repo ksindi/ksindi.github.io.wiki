@@ -4,7 +4,7 @@ This style follows the [Google Python Style Guide](http://google-styleguide.goog
 
 # Summary
 
-- When in doubt refer to Effective Python, PEP8 or PyCharm
+- When in doubt refer to Effective Python, PEP8, PyCharm or Clean Code
 
 - Python Language Rules
   -  Imports: Import only modules and only by name __(no wildcard imports)__
