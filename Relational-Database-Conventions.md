@@ -55,15 +55,15 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 
     | Example       | Rating | Reason                                             |
     |---------------|--------|----------------------------------------------------|
-    | Level         | Bad:   | “Level” is a reserved word in SQL Server           |
-    | dexter        | Bad:   | First letters should be capitalized                |
-    | Zip\_Codes    | Bad:   | Plural and “ZIP” should be capitalized             |
-    | Receipt       | Good.  |                                                    |
-    | StarWars      | Bad:   | Words should be separated by underscores           |
-    | Criteria      | Bad:   | “Criteria” is plural; should be “Criterion”        |
-    | Thrashed      | Bad:   | Not a noun                                         |
-    | Turkey\_Pie   | Good.  |                                                    |
-    | Age\_of\_Emps | Bad:   | “of” should be capitalized and “Emps” is not clear |
+    | Level         | Bad    | “Level” is a reserved word in SQL Server           |
+    | dexter        | Bad    | First letters should be capitalized                |
+    | Zip\_Codes    | Bad    | Plural and “ZIP” should be capitalized             |
+    | Receipt       | Good   |                                                    |
+    | StarWars      | Bad    | Words should be separated by underscores           |
+    | Criteria      | Bad    | “Criteria” is plural; should be “Criterion”        |
+    | Thrashed      | Bad    | Not a noun                                         |
+    | Turkey\_Pie   | Good   |                                                    |
+    | Age\_of\_Emps | Bad    | “of” should be capitalized and “Emps” is not clear |
 
 
 ## Fields
