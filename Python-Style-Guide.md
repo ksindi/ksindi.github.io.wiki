@@ -1,7 +1,5 @@
 # Python Style Guide
 
-This style follows the [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html); this document describes only those respects in which the style from what is laid out in that document.
-
 ## Summary
 -   Python Language Rules
     -  Imports: Import only modules and only by name
