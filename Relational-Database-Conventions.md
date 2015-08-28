@@ -17,9 +17,9 @@ Original authors: R. Robert Hentzel, Tim Hentzel
 -   [Documentation](#documentation)
 
 [Appendices](#appendices):
--   [Appendix A: Common Abbreviations/Acronyms](appendix-a-common-abbreviations-acronyms)
--   [Appendix R: Reserved Words](appendix-r-reserved-words)
--   [Appendix T: Sample Triggers](appendix-t-sample-triggers)
+-   [Appendix A: Common Abbreviations/Acronyms](#appendix-a-common-abbreviationsacronyms)
+-   [Appendix R: Reserved Words](#appendix-r-reserved-words)
+-   [Appendix T: Sample Triggers](#appendix-t-sample-triggers)
 
 ## Sections
 
