@@ -81,8 +81,8 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   The names of fields intended for frequent use as the target of
     foreign keys will have their table name prepended, if a table name
     has not already been prepended.
--   Words reserved by common databases (Oracle, MySQL) may not be used
-    as field names.
+-   Words reserved by common databases (Oracle, MySQL, SQL Server) may
+    not be used as field names.
 -   Words may not be abbreviated unless the abbreviation is clear and is
     used consistently within the data model (See Appendix C).
 -   Surrogate keys will be named "id", probably with the table name
@@ -112,7 +112,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     ```sql
     CREATE TABLE Department (
         id NUMERIC(10,0) PRIMARY KEY,
-        code VARCHAR2(50) NOT NULL UNIQUE CHECK((UPPER(code) = code) AND (INSTR(code, ' ') = 0) ),
+        code VARCHAR2(50) NOT NULL UNIQUE CHECK((UPPER(code) = code) AND (INSTR(code, ' ') = 0)),
         name VARCHAR2(100) NOT NULL UNIQUE
     );
     ```
@@ -343,9 +343,9 @@ All foreign keys should be NOT NULL.
 -   All data models should contain a table created as:
     ```sql
     CREATE TABLE Model_Version(
-            model VARCHAR(64) NOT NULL,
-            version VARCHAR(64) NOT NULL,
-            PRIMARY KEY (model)
+        model VARCHAR(64) NOT NULL,
+        version VARCHAR(64) NOT NULL,
+        PRIMARY KEY (model)
     )
     ```
 
@@ -372,7 +372,9 @@ database objects no matter how common the usage.
 | cls                  | class        |
 | def                  | defintion    |
 | disp                 | display      |
+| grp                  | group        |
 | org                  | organization |
+| param                | parameter    |
 | qty                  | quantity     |
 | seq                  | sequence     |
 | std                  | standard     |
