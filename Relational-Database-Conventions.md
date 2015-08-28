@@ -2,15 +2,13 @@
 
 Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)
 
-Original authors:  
-R. Robert Hentzel
-Tim Hentzel
+Original authors: R. Robert Hentzel, Tim Hentzel
 
 [Sections](#Sections):
 
--   [Tables](####Tables)
+-   [Tables](#Tables)
 -   [Fields](#Fields)
--   [Identities (Surrogate Keys)](#Identities)
+-   [Identities](#Identities)
 -   [Integrity](#Integrity)
 -   [Other Database Objects](#Other-Database-Objects)
 -   [Tracking](#Tracking)
