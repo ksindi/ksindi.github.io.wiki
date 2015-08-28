@@ -79,8 +79,8 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     not be used as field names.
 -   Words may not be abbreviated unless the abbreviation is clear and is
     used consistently within the data model (See Appendix C).
--   Surrogate keys will be named "id", probably with the table name
-    prepended.
+-   Surrogate keys will be named "id". Foreign keys will have associated
+    table name prepended.
 -   A field which contains numbers indicated the order in which its
     elements should be displayed or processed should be called "seq"
     ("seq" instead of "sequence" to prevent naming conflicts with Oracle
