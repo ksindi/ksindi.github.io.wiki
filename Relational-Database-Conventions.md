@@ -102,7 +102,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     developers should contain a "code" column. This column should
     contain only capital letters, underscores and no whitespace
     characters. This column should be uniquely indexed. Consider, for
-    example, the following table:\
+    example, the following table:
     ```sql
     CREATE TABLE Department (
         id NUMERIC(10,0) PRIMARY KEY,
