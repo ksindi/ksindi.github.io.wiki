@@ -17,9 +17,9 @@ Original authors: R. Robert Hentzel, Tim Hentzel
 -   [Documentation](#documentation)
 
 [Appendices](#appendices):
--   [Appendix A: Common Abbreviations/Acronyms](appendix-a)
--   [Appendix R: Reserved Words](appendix-r)
--   [Appendix T: Sample Triggers](appendix-t)
+-   [Appendix A: Common Abbreviations/Acronyms](appendix-a-common-abbreviations-acronyms)
+-   [Appendix R: Reserved Words](appendix-r-reserved-words)
+-   [Appendix T: Sample Triggers](appendix-t-sample-triggers)
 
 ## Sections
 
@@ -133,7 +133,7 @@ Original authors: R. Robert Hentzel, Tim Hentzel
 -   Surrogate keys will have an integral data type whose size is
     approximately 32 bits (INT for SQL Server, NUMBER(9,0) for Oracle).
 -   Identities will start at 1000 and increment by one (except for the
-    special values described in III.3 and III.4).
+    special values described herein).
 -   Surrogate keys will always have the following eight special
     one-digit codes used to encode various common types of missing data:
 
@@ -231,8 +231,9 @@ The status of unavailable data should be indicated using the following
 convention:
 
 -   For foreign keys to surrogate keys (that is, id fields), the
-    standard single-digit codes should be used (see III) along with any
-    specific two- or three-digit codes defined only for that table.
+    standard single-digit codes should be used along with any
+    specific two- or three-digit codes defined only for that table
+    (see [Identities](#identities)).
 -   For character data, the following characters, codes, or strings
     should be used to indicate the status of the field. These obviously
     encode special cases which should be checked by applications in
