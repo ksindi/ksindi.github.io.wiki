@@ -12,7 +12,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   [Other Database Objects](#other-database-objects)
 -   [Tracking](#tracking)
 -   [Normalization](#normalization)
--   [Design Best Practices](#design)
+-   [Design Best Practices](#design-best-practices)
 -   [Miscellaneous](#misc)
 -   [Documentation](#documentation)
 
