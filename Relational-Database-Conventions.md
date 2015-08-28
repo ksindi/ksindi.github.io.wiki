@@ -4,13 +4,11 @@ Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)
 
 Original authors:  
 R. Robert Hentzel
-([topquark@silicon-age.com](<topquark@silicon-age.com>))  
 Tim Hentzel
-([thentzel@silicon-age.com](<thentzel@silicon-age.com>))
 
 [Sections](#Sections):
 
--   [Tables](#Tables)
+-   [Tables](####Tables)
 -   [Fields](#Fields)
 -   [Identities (Surrogate Keys)](#Identities)
 -   [Integrity](#Integrity)
