@@ -32,8 +32,8 @@ Sections:
 -   Separate words in table names will be separated by underscores.
 -   Table names will be restricted to 30 characters for portability
     reasons.
--   Words reserved by common databases (Oracle, Informix, Sybase, SQL
-    Server) may not be used as table names.
+-   Words reserved by common databases (Oracle, MySQL) may not be used
+    as table names.
 -   Words may not be abbreviated unless the abbreviation is clear,
     documented, and is used consistently within the data model.
 -   If a table Y provides the principal classification of the rows of
