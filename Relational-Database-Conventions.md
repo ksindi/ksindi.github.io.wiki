@@ -17,7 +17,7 @@ Sections:
 -   [Documentation](#documentation)
 
 [Appendices](#appendices):
--   Appendix A: Common Abbreviations
+-   Appendix A: Common Abbreviations/Acronyms
 -   Appendix R: Reserved Words
 -   Appendix T: Sample Triggers
 
@@ -373,7 +373,7 @@ All foreign keys should be NOT NULL.
 
 ### Appendices
 
--   Appendix R: Common Abbreviations/Acronyms
+-   Appendix A: Common Abbreviations/Acronyms
     -   Document the use of any abbreviation when used for naming
         database objects no matter how common the usage.
 
