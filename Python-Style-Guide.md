@@ -47,7 +47,17 @@ Even if the module is in the same package, do not directly import the module wit
 ## Function Arguments
 TODO
 
-## `__doc__` strings 
+## Documentation
+Module vs class-level documentation.
+Doc tests
+
+## Python Magic
+Contextmanagers
+Magic methods
+
+## Python drawbacks
+- The GIL
+- Use numpy
 
 ## Python 3 Compatibility
 six vs. futures
