@@ -13,8 +13,6 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   [Design Best Practices](#design-best-practices)
 -   [Miscellaneous](#misc)
 -   [Documentation](#documentation)
-
-[Appendices](#appendices)
 -   [Appendix A: Common Abbreviations/Acronyms](#appendix-a-common-abbreviationsacronyms)
 -   [Appendix R: Reserved Words](#appendix-r-reserved-words)
 -   [Appendix T: Sample Triggers](#appendix-t-sample-triggers)
