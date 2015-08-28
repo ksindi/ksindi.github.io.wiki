@@ -1,15 +1,11 @@
-_Placeholder_
+# Python Style Guide
 
 This style follows the [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html); this document describes only those respects in which the style from what is laid out in that document.
 
-# Summary
-
-- When in doubt refer to Effective Python, PEP8, PyCharm or Clean Code
-
+## Summary
 - Python Language Rules
   -  Imports: Import only modules and only by name __(no wildcard imports)__
   -  Function Arguments: Pass positional arguments positionally and keyword arguments by keyword.
-
 - Python Style Rules
 - Programs are much easier to maintain when all files have a consistent style. Here is the canonical Python style.
 
@@ -17,21 +13,17 @@ This style follows the [Google Python Style Guide](http://google-styleguide.goog
 -  Interpreter: either omitted or `#!/usr/bin/python`
 -  Imports grouping, order and sorting: One per line, grouped and ordered by packages, sorted alphabetically
 -  Naming: *`foo_bar.py` not `foo-bar.py`
+- When in doubt refer to Effective Python, PEP8, PyCharm or Clean Code
 
-# Python Language Rules
-## Imports
-
+## Python Language Rules
+### Imports
 
 Imports are always put at the top of the file, just after any module comments and `__doc__` strings and before module globals and constants. Imports should be grouped with the order being most generic to least generic:
 
 -   standard library imports
 -   third-party library imports
--   Google App Engine imports
--   django framework imports
--   SoC framework imports
--   SoC-based module imports
 -   application specific imports
--   imports from "tests/" - test utilities and Melange-specific test modules
+-   imports from "tests/" - test utilities
 
 Sorting should be done alphabetically.
 
@@ -39,8 +31,7 @@ Resolution of clashing names between soc-framework and soc-module modules should
 
 foo_utils and bar_utils
 
-
-### Group and order
+Example:
 ```
 import os  # python level modules
 import sys  # notice they are separate
@@ -52,11 +43,15 @@ from models.graphics import views as graphics_views  # custom libraries
 
 Even if the module is in the same package, do not directly import the module without the full package name. This might cause the package to be imported twice and have unintended side effects.
 
-# Function Arguments
+## Function Arguments
 TODO
+
+## `__doc__` strings 
 
 ## Python 3 Compatability
 TODO
+
+## Unit tests
 
 ## Python Style Rules
 
@@ -84,7 +79,7 @@ Indent your code blocks with 4 spaces.
 -   Place related classes and top-level functions together in a module. Unlike Java, there is no need to limit yourself to one class per module. However, make sure the classes and top-level functions in the same module have [high cohesion](http://en.wikipedia.org/wiki/Cohesion_(computer_science)).
 -   Use `CapWords` for class names, but `lower_with_under.py` for module names.
 
-## Naming examples
+### Naming examples
 
 |**Type**|**Public**|**Internal**|
 |*Packages*|`lower_with_under`||
