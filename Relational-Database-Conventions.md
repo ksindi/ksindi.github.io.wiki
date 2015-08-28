@@ -332,7 +332,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     non-standard database extensions.
 -   All data models should contain a table created as:
     ```sql
-    CREATE TABLE Model_Version(
+    CREATE TABLE Model_Version (
         model VARCHAR(64) NOT NULL,
         version VARCHAR(64) NOT NULL,
         PRIMARY KEY (model)
