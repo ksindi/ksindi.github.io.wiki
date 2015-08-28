@@ -3,7 +3,7 @@
 Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)  
 Original authors: R. Robert Hentzel, Tim Hentzel
 
-Sections:
+[Sections](#sections):
 
 -   [Tables](#tables)
 -   [Fields](#fields)
@@ -17,13 +17,13 @@ Sections:
 -   [Documentation](#documentation)
 
 [Appendices](#appendices):
--   Appendix A: Common Abbreviations/Acronyms
--   Appendix R: Reserved Words
--   Appendix T: Sample Triggers
+-   [Appendix A: Common Abbreviations/Acronyms](appendix-a)
+-   [Appendix R: Reserved Words](appendix-r)
+-   [Appendix T: Sample Triggers](appendix-t)
 
-### Sections
+## Sections
 
-#### Tables
+### Tables
 
 -   Table names will be singular nouns.
 -   The initial character of each table name and the first character of
@@ -73,7 +73,7 @@ Sections:
     | Age\_of\_Emps | Bad:   | “of” should be capitalized and “Emps” is not clear |
 
 
-#### Fields
+### Fields
 
 -   Field names will be singular nouns or verb phrases.
 -   Field names will be entirely lowercase.
@@ -128,7 +128,7 @@ Sections:
     implement this standard correctly, change the appropriate model
     property to "duplicate names allowed."
 
-#### Identities
+### Identities
 
 -   Surrogate keys will have an integral data type whose size is
     approximately 32 bits (INT for SQL Server, NUMBER(9,0) for Oracle).
@@ -209,7 +209,7 @@ Sections:
     for different types of inheritance. They should be given 2- or
     3-digit codes as appropriate.
 
-#### Integrity
+### Integrity
 
 All tables will have primary keys.
 
@@ -287,7 +287,7 @@ All foreign keys should be NOT NULL.
 -   User defined types should have "\_t" appended to their names.
 -   Stored procedures should have "\_sp" appended to their names.
 
-#### Tracking
+### Tracking
 
 -   All tables should have fields named "inserted" and "updated" that
     contain the times at which each row was inserted and last updated.
@@ -303,7 +303,7 @@ All foreign keys should be NOT NULL.
     general code for a row that is currently valid and has no specified
     date of invalidation.
 
-#### Normalization
+### Normalization
 
 -   All data models should be in
     [Boyce-Codd Normal Form](https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form);
@@ -312,7 +312,7 @@ All foreign keys should be NOT NULL.
 -   Denormalization from this standard should be documented and
     justified.
 
-#### Design Best Practices
+### Design Best Practices
 
 -   Measurements
     -   When storing measurement information such as mass, length,
@@ -332,7 +332,7 @@ All foreign keys should be NOT NULL.
     -   The parent id of top-level entries should have their parent\_id
         set to the primary key.
 
-#### Miscellaneous
+### Miscellaneous
 
 -   True is to be represented as +1, false as 0. In particular, note
     that Visual Basic takes true to be -1.
@@ -364,34 +364,33 @@ All foreign keys should be NOT NULL.
     absolutely necessary, table names should contain only alphanumeric
     characters and underscores.
 
-#### Documentation
+### Documentation
+Not Available.
 
--   Not Available.
+## Appendices
 
-### Appendices
+### Appendix A: Common Abbreviations/Acronyms
+Document the use of any abbreviation when used for naming
+database objects no matter how common the usage.
 
--   Appendix A: Common Abbreviations/Acronyms
-    -   Document the use of any abbreviation when used for naming
-        database objects no matter how common the usage.
-
-        | Abbreviation/Acronym | Expansion    |
-        |----------------------|--------------|
-        | cls                  | class        |
-        | def                  | defintion    |
-        | disp                 | display      |
-        | org                  | organization |
-        | qty                  | quantity     |
-        | seq                  | sequence     |
-        | std                  | standard     |
-        | str                  | string       |
-        | sys                  | system       |
-        | val                  | value        |
+| Abbreviation/Acronym | Expansion    |
+|----------------------|--------------|
+| cls                  | class        |
+| def                  | defintion    |
+| disp                 | display      |
+| org                  | organization |
+| qty                  | quantity     |
+| seq                  | sequence     |
+| std                  | standard     |
+| str                  | string       |
+| sys                  | system       |
+| val                  | value        |
          
-    -   Any standard measurement reductions such as "mi" for mile and
-        "km" for kilometer.
+Any standard measurement reductions such as "mi" for mile and
+"km" for kilometer.
 
--   Appendix R: Reserved Words
-    -   Not Available
+### Appendix R: Reserved Words
+Not Available
 
--   Appendix T: Sample Triggers
-    -   Not Available
+### Appendix T: Sample Triggers
+Not Available
