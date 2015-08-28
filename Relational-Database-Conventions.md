@@ -292,8 +292,8 @@ All foreign keys should be NOT NULL.
     fields should be maintained by triggers. See Appendix T for examples
     of such triggers for Oracle and SQL Server.
 -   Columns used to indicate the first and last dates (or other ranges)
-    of validity for a row should be named "start\_valid" and
-    "end\_valid" respectively. "9999-01-01" should be used as the
+    of validity for a row should be named "start\_date" and
+    "end\_date" respectively. "9999-01-01" should be used as the
     general code for a row that is currently valid and has no specified
     date of invalidation.
 
