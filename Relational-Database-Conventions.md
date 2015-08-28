@@ -4,24 +4,23 @@ Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)
 
 Original authors: R. Robert Hentzel, Tim Hentzel
 
-[Sections](#Sections):
+Sections:
 
--   [Tables](#Tables)
--   [Fields](#Fields)
--   [Identities](#Identities)
--   [Integrity](#Integrity)
--   [Other Database Objects](#Other-Database-Objects)
--   [Tracking](#Tracking)
--   [Normalization](#Normalization)
--   [Design Best Practices](#Design)
--   [Miscellaneous](#Misc)
--   [Documentation](#Documentation)
+-   [Tables](#tables)
+-   [Fields](#fields)
+-   [Identities](#identities)
+-   [Integrity](#integrity)
+-   [Other Database Objects](#other-database-objects)
+-   [Tracking](#tracking)
+-   [Normalization](#normalization)
+-   [Design Best Practices](#design)
+-   [Miscellaneous](#misc)
+-   [Documentation](#documentation)
 
-[Appendices](#Appendices):
--   [Appendix A: Common Abbreviations](#Common-Abbreviations)
--   [Appendix R: Reserved Words](#Reserved-Words)
--   [Appendix S: Recommended Data Modeling Software](#Recommended-Data-Modeling-Software)
--   [Appendix T: Sample Triggers](#Sample-Triggers)
+[Appendices](#appendices):
+-   Appendix A: Common Abbreviations
+-   Appendix R: Reserved Words
+-   Appendix T: Sample Triggers
 
 ### Sections
 
@@ -382,10 +381,8 @@ All foreign keys should be NOT NULL.
 ### Appendices
 
 -   Appendix R: Common Abbreviations/Acronyms
-    -   The following are common abbreviations that are commonly used by
-        Silicon Age in production databases. Document the use of any
-        abbreviation when used for naming database objects no matter how
-        common the usage.
+    -   Document the use of any abbreviation when used for naming
+        database objects no matter how common the usage.
 
         | Abbreviation/Acronym | Expansion    |
         |----------------------|--------------|
