@@ -204,53 +204,49 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 
 ### Integrity
 
-All tables will have primary keys.
+-   All tables will have primary keys.
+-   All logical foreign key relationships will be created; if
+    performance considerations prevent their use, they should be
+    disabled, not deleted.
+-   Nearly every table should have a surrogate key which forms its
+    (entire) primary key.
+-   NULLs should appear only when a field is inapplicable to the row
+    because of polymorphism. In some databases NULL may also be used
+    to indicate the empty string if it is syntactically identical to
+    ''. In addition, some databases treat NULL textual fields far more
+    (space-)efficiently than empty textual fields; in these cases the
+    use of NULL may be preferable. In all other cases, NULL values
+    should not appear and fields should be declared "NOT NULL."
+-   The status of unavailable data should be indicated using the following
+    convention:
 
-All logical foreign key relationships will be created; if performance
-considerations prevent their use, they should be disabled, not deleted.
+    -   For foreign keys to surrogate keys (that is, id fields), the
+        standard single-digit codes should be used along with any
+        specific two- or three-digit codes defined only for that table
+        (see [Identities](#identities)).
+    -   For character data, the following characters, codes, or strings
+        should be used to indicate the status of the field. These obviously
+        encode special cases which should be checked by applications in
+        order to perform the correct action.
 
-Nearly every table should have a surrogate key which forms its (entire)
-primary key.
+        | Meaning     | 1-2 Chars | 3-14 Chars | 15+ Chars        |
+        |-------------|-----------|------------|------------------|
+        | None        | ‘-’       | ‘—’        | ‘None’           |
+        | Not App.    | ‘/’       | ‘///’      | ‘Not Applicable’ |
+        | Unspecified | ‘?’       | ‘???’      | ‘Unspecified’    |
+        | Unknown     | ‘&’       | ‘&&&’      | ‘Unknown’        |
+        | Custom      | ‘~’       | ‘~~~’      | ‘Custom’         |
+        | Structural  | ‘\#’      | ‘\#\#\#’   | ‘Structural’     |
+        | Error       | ‘!’       | ‘!!!’      | ‘Error’          |
+        | Inherit     | ‘^’       | ‘^^^’      | ‘Inherit’        |
 
-NULLs should appear only when a field is inapplicable to the row because
-of polymorphism. In some databases NULL may also be used to indicate the
-empty string if it is syntactically identical to ''. In addition, some
-databases treat NULL textual fields far more (space-)efficiently than
-empty textual fields; in these cases the use of NULL may be preferable.
-In all other cases, NULL values should not appear and fields should be
-declared "NOT NULL."
+        *An attempt has been made to choose codes that will not interfere
+        with real data. In the event that they do, choose appropriate codes
+        and document the deviation from the standard.*
 
-The status of unavailable data should be indicated using the following
-convention:
-
--   For foreign keys to surrogate keys (that is, id fields), the
-    standard single-digit codes should be used along with any
-    specific two- or three-digit codes defined only for that table
-    (see [Identities](#identities)).
--   For character data, the following characters, codes, or strings
-    should be used to indicate the status of the field. These obviously
-    encode special cases which should be checked by applications in
-    order to perform the correct action.
-
-    | Meaning     | 1-2 Chars | 3-14 Chars | 15+ Chars        |
-    |-------------|-----------|------------|------------------|
-    | None        | ‘-’       | ‘—’        | ‘None’           |
-    | Not App.    | ‘/’       | ‘///’      | ‘Not Applicable’ |
-    | Unspecified | ‘?’       | ‘???’      | ‘Unspecified’    |
-    | Unknown     | ‘&’       | ‘&&&’      | ‘Unknown’        |
-    | Custom      | ‘~’       | ‘~~~’      | ‘Custom’         |
-    | Structural  | ‘\#’      | ‘\#\#\#’   | ‘Structural’     |
-    | Error       | ‘!’       | ‘!!!’      | ‘Error’          |
-    | Inherit     | ‘^’       | ‘^^^’      | ‘Inherit’        |
-
-    *An attempt has been made to choose codes that will not interfere
-    with real data. In the event that they do, choose appropriate codes
-    and document the deviation from the standard.*
-
-Where appropriate, character fields should DEFAULT to the appropriate
-value which, in most cases, will be '?', '???', or 'Unspecified'.
-
-All foreign keys should be NOT NULL.
+   -   Where appropriate, character fields should DEFAULT to the appropriate
+       value which, in most cases, will be '?', '???', or 'Unspecified'.
+   -   All foreign keys should be NOT NULL.
 
 ### Other Database Objects
 
