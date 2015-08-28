@@ -1,7 +1,6 @@
 # Relational Database Conventions
 
-Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)
-
+Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)  
 Original authors: R. Robert Hentzel, Tim Hentzel
 
 Sections:
@@ -351,11 +350,6 @@ All foreign keys should be NOT NULL.
     the procedures from applications.
 -   Usefully comment all SQL commands in applications that use
     non-standard database extensions.
--   All model diagrams should include the Silicon Age, Inc. name (and
-    logo, if possible), the Silicon Age URL, the creator['s|s'] names
-    and e-mail addresses, the date started, the name of the client, the
-    date completed, the version number, and the location of complete
-    documentation.
 -   All data models should contain a table created as:
     ```sql
         CREATE TABLE Model_Version(
