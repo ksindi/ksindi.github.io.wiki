@@ -86,7 +86,7 @@ Sections:
 -   Words reserved by common databases (Oracle, Informix, Sybase, SQL
     Server) may not be used as field names.
 -   Words may not be abbreviated unless the abbreviation is clear and is
-    used consistently within the data model (See [Appendix C](#ABBREVIATIONS)).
+    used consistently within the data model (See Appendix C).
 -   Surrogate keys will be named "id", probably with the table name
     prepended.
 -   A field which contains numbers indicated the order in which its
@@ -232,8 +232,7 @@ convention:
 
 -   For foreign keys to surrogate keys (that is, id fields), the
     standard single-digit codes should be used (see III) along with any
-    specific two- or three-digit codes defined only for that table (see
-    [Special Codes](#Special-Codes)).
+    specific two- or three-digit codes defined only for that table.
 -   For character data, the following characters, codes, or strings
     should be used to indicate the status of the field. These obviously
     encode special cases which should be checked by applications in
