@@ -305,15 +305,12 @@ All foreign keys should be NOT NULL.
 
 #### Normalization
 
--   All data models should be in Boyce-Codd Normal Form; BCNF is
-    slightly stronger than Third Normal Form and, in most cases, is
+-   All data models should be in
+    [Boyce-Codd Normal Form](https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form);
+    BCNF is slightly stronger than Third Normal Form and, in most cases, is
     equivalent to it.
 -   Denormalization from this standard should be documented and
     justified.
--   BCNF is described at
-    [http://www.cs.jcu.edu.au/ftp/web/teaching/Subjects/cp3020/6/6.html]
-    (http://www.cs.jcu.edu.au/ftp/web/teaching/Subjects/cp3020/6/6.html)
-    along with First, Second, and Third Normal Forms for reference.
 
 #### Design Best Practices
 
