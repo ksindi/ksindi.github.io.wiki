@@ -3,8 +3,6 @@
 _Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)_  
 _Original authors: R. Robert Hentzel, Tim Hentzel_
 
-[Sections](#sections)
-
 -   [Tables](#tables)
 -   [Fields](#fields)
 -   [Identities](#identities)
