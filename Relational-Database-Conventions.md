@@ -250,10 +250,7 @@ database objects no matter how common the usage.
 | Abbreviation/Acronym | Expansion    |
 |----------------------|--------------|
 | cls                  | class        |
-| def                  | defintion    |
-| disp                 | display      |
 | grp                  | group        |
-| org                  | organization |
 | param                | parameter    |
 | qty                  | quantity     |
 | seq                  | sequence     |
