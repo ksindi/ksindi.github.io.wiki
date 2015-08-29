@@ -70,7 +70,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     table name prepended.
 -   Words reserved by common databases may not be used as field names.
 -   Words may not be abbreviated unless the abbreviation is clear and is
-    used consistently within the data model (See
+    used consistently within the data model (see
     [Appendix A](#appendix-a-common-abbreviationsacronyms)).
 -   A field which contains numbers indicated the order in which its
     elements should be displayed or processed should be called "seq".
@@ -194,9 +194,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     insert, update, delete, and select respectively. If the database
     allows the specification of BEFORE and AFTER triggers (as Oracle
     does), the Timing variable should be replaced with "b" or "a".
--   Sequences (in Oracle) should be named after the field that it will
-    be used to populate and have "\_sq" appended to its name.
--   Named defaults (as in MySQL) should have "\_df" appended to their names.
+-   Named defaults should have "\_df" appended to their names.
 -   Denormalized tables that are automatically maintained by triggers,
     background processes, or other means should have "\_d" appended to
     their names.
