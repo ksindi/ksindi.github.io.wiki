@@ -74,7 +74,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   Words reserved by common databases (Oracle, MySQL, SQL Server) may
     not be used as field names.
 -   Words may not be abbreviated unless the abbreviation is clear and is
-    used consistently within the data model (See Appendix C).
+    used consistently within the data model (See [Appendix A](#appendix-a-common-abbreviationsacronyms)).
 -   Surrogate keys will be named "id". Foreign keys will have associated
     table name prepended.
 -   A field which contains numbers indicated the order in which its
@@ -120,16 +120,16 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   Surrogate keys will always have the following eight special
     one-digit codes used to encode various common types of missing data:
 
-    | Identifier | Name                   | Meaning (Example: Person.hat\_id)     |
-    |------------|------------------------| --------------------------------------|
-    | 1          | None                   | has no hat (and we know it)           |
-    | 2          | Not Applicable         | logically inconsistent to have hat    |
-    | 3          | Unspecified            | may be associated but unknown         |
-    | 4          | Unknown                | unknown after efforts to get state    |
-    | 5          | Custom                 | can't be properly associated with Hat |
-    | 6          | Structural or Internal | required only for referential integrity (e.g. Hat.color\_type\_id for Hat.hat\_id BETWEEN 1 and 8.) |
-    | 7          | Error                  | error occurred in generation of id |
-    | 8          | Inherit                | field should be obtained from some other part of the data model               |
+    | ID | Name           | Meaning (Example: Person.hat\_id)     |
+    |----|----------------|---------------------------------------|
+    | 1  | None           | has no hat (and we know it)           |
+    | 2  | Not Applicable | logically inconsistent to have hat (e.g. Person.is_cremated) |
+    | 3  | Unspecified    | may be associated but unknown         |
+    | 4  | Unknown        | unknown after efforts to get state    |
+    | 5  | Custom         | can't be properly associated with Hat |
+    | 6  | Structural     | required only for referential integrity (e.g. Hat.color\_type\_id for Hat.hat\_id between 1 and 8.) |
+    | 7  | Error          | error occurred in generation of id |
+    | 8  | Inherit        | field obtained from other part of data model |
 
 -   Some tables may require additional special codes, most frequently
     for different types of inheritance. They should be given 2- or
