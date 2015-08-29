@@ -9,8 +9,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   [Tracking](#tracking)
 -   [Normalization](#normalization)
 -   [Design Best Practices](#design-best-practices)
--   [Miscellaneous](#misc)
--   [Documentation](#documentation)
+-   [Miscellaneous](#miscellaneous)
 -   [Appendix A: Common Abbreviations/Acronyms](#appendix-a-common-abbreviationsacronyms)
 -   [Appendix R: Reserved Words](#appendix-r-reserved-words)
 -   [Appendix T: Sample Triggers](#appendix-t-sample-triggers)
@@ -290,7 +289,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   All data models should be in
     [Boyce-Codd normal form](https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form);
     BCNF is slightly stronger than
-    [Third normal Form](https://en.wikipedia.org/wiki/Third_normal_form) and, in most cases, is
+    [Third normal form](https://en.wikipedia.org/wiki/Third_normal_form) and, in most cases, is
     equivalent to it.
 -   Denormalization from this standard should be documented and
     justified.
