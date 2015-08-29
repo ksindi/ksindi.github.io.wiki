@@ -97,7 +97,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     example, the following table:
     ```sql
     CREATE TABLE Department (
-        id NUMERIC(10,0) PRIMARY KEY,
+        id INT PRIMARY KEY,
         code VARCHAR(50) NOT NULL UNIQUE CHECK((UPPER(code) = code) AND (INSTR(code, ' ') = 0)),
         name VARCHAR(100) NOT NULL UNIQUE
     );
