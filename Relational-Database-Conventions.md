@@ -107,9 +107,9 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     );
     ```
 
-    Typical entries in the name field would include "Finance", "Human
-    Resources", and "Engineering". Related code entries would include
-    "FINANCE", "HUMAN\_RESOURCES", and "ENGINEERING".
+    Typical entries in the name field would include "Human
+    Resources" and "Engineering". Related code entries would include
+    "HUMAN\_RESOURCES" and "ENGINEERING".
 
 ## Identities
 
@@ -122,12 +122,12 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 
     | ID | Name           | Meaning (Example: Person.hat\_id)     |
     |----|----------------|---------------------------------------|
-    | 1  | None           | has no hat (and we know it)           |
-    | 2  | Not Applicable | logically inconsistent to have hat (e.g. Person.is_cremated) |
-    | 3  | Unspecified    | may be associated but unknown (typically for new inserts)    |
+    | 1  | None           | has no hat -- and we know it          |
+    | 2  | Not Applicable | logically inconsistent to have hat (Person.is_alive = 0) |
+    | 3  | Unspecified    | may be associated but unknown (new inserts) |
     | 4  | Unknown        | unknown after efforts to get state    |
     | 5  | Custom         | can't be properly associated with Hat |
-    | 6  | Structural     | for referential integrity (e.g. Hat.color\_id for Hat.hat\_id between 1 and 8.) |
+    | 6  | Structural     | for referential integrity (Hat.color\_id for Hat.hat\_id between 1 and 8.) |
     | 7  | Error          | error occurred in generation of id    |
     | 8  | Inherit        | field obtained from other part of data model |
 
