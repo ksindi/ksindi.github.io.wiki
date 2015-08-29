@@ -120,16 +120,16 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   Surrogate keys will always have the following eight special
     one-digit codes used to encode various common types of missing data:
 
-    | Identifier | Name                   | Meaning (Person.hat\_id)           |
-    |------------|------------------------| -----------------------------------|
-    | 1          | None                   | has no hat (and we know it)        |
-    | 2          | Not Applicable         | logically inconsistent to have hat |
-    | 3          | Unspecified            |                |
-    | 4          | Unknown                |                |
-    | 5          | Custom                 |                |
-    | 6          | Structural or Internal |                |
-    | 7          | Error                  |                |
-    | 8          | Inherit                |                |
+    | Identifier | Name                   | Meaning (Example: Person.hat\_id)     |
+    |------------|------------------------| --------------------------------------|
+    | 1          | None                   | has no hat (and we know it)           |
+    | 2          | Not Applicable         | logically inconsistent to have hat    |
+    | 3          | Unspecified            | may be associated but unknown         |
+    | 4          | Unknown                | unknown after efforts to get state    |
+    | 5          | Custom                 | can't be properly associated with Hat |
+    | 6          | Structural or Internal | required only for referential integrity (e.g. Hat.color\_type\_id for Hat.hat\_id BETWEEN 1 and 8.) |
+    | 7          | Error                  | error occurred in generation of id |
+    | 8          | Inherit                | field should be obtained from some other part of the data model               |
 
 -   Some tables may require additional special codes, most frequently
     for different types of inheritance. They should be given 2- or
