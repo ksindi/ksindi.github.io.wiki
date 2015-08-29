@@ -21,8 +21,8 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     other characters should be lowercase.
 -   Separate words in table names will be separated by underscores.
 -   Table names will be restricted to 30 characters.
--   Words reserved by common databases (Oracle, MySQL) may not be used
-    as table names.
+-   Words reserved by common databases (PostgreSQL, MySQL) may not be
+    used as table names.
 -   Words may not be abbreviated unless the abbreviation is clear,
     documented, and is used consistently within the data model.
 -   If a table Y provides the principal classification of the rows of
@@ -68,20 +68,16 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   Field names will be entirely lowercase.
 -   Separate words in field names will be divided by underscores.
 -   Field names will be restricted to 30 characters.
--   The names of fields intended for frequent use as the target of
-    foreign keys will have their table name prepended, if a table name
-    has not already been prepended.
--   Words reserved by common databases (Oracle, MySQL, SQL Server) may
-    not be used as field names.
--   Words may not be abbreviated unless the abbreviation is clear and is
-    used consistently within the data model (See [Appendix A](#appendix-a-common-abbreviationsacronyms)).
 -   Surrogate keys will be named "id". Foreign keys will have associated
     table name prepended.
+-   Words reserved by common databases (PostgreSQL, MySQL) may not be
+    used as field names.
+-   Words may not be abbreviated unless the abbreviation is clear and is
+    used consistently within the data model (See [Appendix A](#appendix-a-common-abbreviationsacronyms)).
 -   A field which contains numbers indicated the order in which its
-    elements should be displayed or processed should be called "seq"
-    ("seq" instead of "sequence" to prevent naming conflicts with Oracle
-    sequences). If multiple sequences are necessary, a role descriptor
-    should be prepended to "seq" as in "display\_seq".
+    elements should be displayed or processed should be called "seq".
+    If multiple sequences are necessary, a role descriptor should be
+    prepended to "seq" as in "display\_seq".
 -   Most tables should contain textual fields called "description" and
     "note". The desc field should contain information that could be
     displayed to a user or client detailing the row. The note field
@@ -102,8 +98,8 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     ```sql
     CREATE TABLE Department (
         id NUMERIC(10,0) PRIMARY KEY,
-        code VARCHAR2(50) NOT NULL UNIQUE CHECK((UPPER(code) = code) AND (INSTR(code, ' ') = 0)),
-        name VARCHAR2(100) NOT NULL UNIQUE
+        code VARCHAR(50) NOT NULL UNIQUE CHECK((UPPER(code) = code) AND (INSTR(code, ' ') = 0)),
+        name VARCHAR(100) NOT NULL UNIQUE
     );
     ```
 
@@ -114,9 +110,9 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 ## Identities
 
 -   Surrogate keys will have an integral data type whose size is
-    approximately 32 bits (INT for SQL Server, NUMBER(9,0) for Oracle).
+    approximately 32 bits.
 -   Identities will start at 1000 and increment by one (except for the
-    special values described herein).
+    special values described in [Identities](#identities)).
 -   Surrogate keys will always have the following eight special
     one-digit codes used to encode various common types of missing data:
 
@@ -214,12 +210,9 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 
 -   All tables should have fields named "inserted" and "updated" that
     contain the times at which each row was inserted and last updated.
-    The appropriate datatypes are DATETIME in SQL Server and DATE in
-    Oracle. These fields should be NOT NULL and default to the current
-    date and time (getdate() in SQL Server, SYSDATE in Oracle).
 -   Whenever performance considerations allow, the inserted and updated
-    fields should be maintained by triggers. See Appendix T for examples
-    of such triggers for Oracle and SQL Server.
+    fields should be maintained by triggers. See
+    [Appendix T](#appendix-t-sample-triggers) for examples.
 -   Columns used to indicate the first and last dates (or other ranges)
     of validity for a row should be named "start\_date" and
     "end\_date" respectively. "9999-01-01" should be used as the
@@ -231,8 +224,8 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   All data models should be in
     [Boyce-Codd normal form](https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form);
     BCNF is slightly stronger than
-    [Third normal form](https://en.wikipedia.org/wiki/Third_normal_form) and, in most cases, is
-    equivalent to it.
+    [Third normal form](https://en.wikipedia.org/wiki/Third_normal_form)
+    and, in most cases, is equivalent to it.
 -   Denormalization from this standard should be documented and
     justified.
 
