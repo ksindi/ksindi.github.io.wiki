@@ -109,8 +109,8 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 
 -   Surrogate keys will have an integral data type whose size is
     approximately 32 bits.
--   Identities will start at 1000 and increment by one (except for the
-    special values described in [Identities](#identities)).
+-   Identities will start at 1000 and increment by one (except for ids
+    described herein).
 -   Surrogate keys will always have the following eight special
     one-digit codes used to encode various common types of missing data:
 
