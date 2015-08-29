@@ -21,15 +21,13 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     other characters should be lowercase.
 -   Separate words in table names will be separated by underscores.
 -   Table names will be restricted to 30 characters.
--   Words reserved by common databases (PostgreSQL, MySQL) may not be
-    used as table names.
+-   Words reserved by common databases may not be used as table names.
 -   Words may not be abbreviated unless the abbreviation is clear,
     documented, and is used consistently within the data model.
 -   If a table Y provides the principal classification of the rows of
     another table X and, in addition, is both slowly-changing and
     single-level, it should be named "X\_Type".
--   Table names may not be generic collective words like "Group" or
-    "Set".
+-   Table names may not be generic collective words like "Group" or "Set".
 -   Self-referencing, hierarchical tables should have the morpheme
     "\_Tree" appended to their names. The "\_Tree" morpheme should *not*
     be included in the name of the primary key because the values
@@ -70,10 +68,10 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   Field names will be restricted to 30 characters.
 -   Surrogate keys will be named "id". Foreign keys will have associated
     table name prepended.
--   Words reserved by common databases (PostgreSQL, MySQL) may not be
-    used as field names.
+-   Words reserved by common databases may not be used as field names.
 -   Words may not be abbreviated unless the abbreviation is clear and is
-    used consistently within the data model (See [Appendix A](#appendix-a-common-abbreviationsacronyms)).
+    used consistently within the data model (See
+    [Appendix A](#appendix-a-common-abbreviationsacronyms)).
 -   A field which contains numbers indicated the order in which its
     elements should be displayed or processed should be called "seq".
     If multiple sequences are necessary, a role descriptor should be
@@ -145,7 +143,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     ''. In addition, some databases treat NULL textual fields far more
     (space-)efficiently than empty textual fields; in these cases the
     use of NULL may be preferable. In all other cases, NULL values
-    should not appear and fields should be declared "NOT NULL."
+    should not appear and fields should be declared "NOT NULL".
 -   The status of unavailable data should be indicated using the following
     convention:
 
@@ -198,8 +196,7 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
     does), the Timing variable should be replaced with "b" or "a".
 -   Sequences (in Oracle) should be named after the field that it will
     be used to populate and have "\_sq" appended to its name.
--   Named defaults (as in SQL Server and Sybase) should have "\_df"
-    appended to their names.
+-   Named defaults (as in MySQL) should have "\_df" appended to their names.
 -   Denormalized tables that are automatically maintained by triggers,
     background processes, or other means should have "\_d" appended to
     their names.
