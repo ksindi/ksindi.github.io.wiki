@@ -1,6 +1,4 @@
-# Relational Database Conventions
-
-_Fork from Silicon Age Relational Database Conventions (v1.1 2000-AUG-30)_  
+_Fork from Silicon Age Relational Database Conventions v1.1_  
 _Original authors: R. Robert Hentzel, Tim Hentzel_
 
 -   [Tables](#tables)
