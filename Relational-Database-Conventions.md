@@ -9,7 +9,6 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   [Tracking](#tracking)
 -   [Normalization](#normalization)
 -   [Design Best Practices](#design-best-practices)
--   [Miscellaneous](#miscellaneous)
 -   [Appendix A: Common Abbreviations/Acronyms](#appendix-a-common-abbreviationsacronyms)
 -   [Appendix R: Reserved Words](#appendix-r-reserved-words)
 -   [Appendix T: Sample Triggers](#appendix-t-sample-triggers)
@@ -52,15 +51,15 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 
     | Example       | Rating | Reason                                             |
     |---------------|--------|----------------------------------------------------|
-    | Level         | Bad    | “Level” is a reserved word in SQL Server           |
+    | Level         | Bad    | "Level" is a reserved word in SQL Server           |
     | dexter        | Bad    | First letters should be capitalized                |
-    | Zip\_Codes    | Bad    | Plural and “ZIP” should be capitalized             |
+    | Zip\_Codes    | Bad    | Plural and "ZIP" should be capitalized             |
     | Receipt       | Good   |                                                    |
     | StarWars      | Bad    | Words should be separated by underscores           |
-    | Criteria      | Bad    | “Criteria” is plural; should be “Criterion”        |
+    | Criteria      | Bad    | "Criteria" is plural; should be "Criterion"        |
     | Thrashed      | Bad    | Not a noun                                         |
     | Turkey\_Pie   | Good   |                                                    |
-    | Age\_of\_Emps | Bad    | “of” should be capitalized and “Emps” is not clear |
+    | Age\_of\_Emps | Bad    | "of" should be capitalized and "Emps" is not clear |
 
 
 ## Fields
@@ -121,73 +120,16 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
 -   Surrogate keys will always have the following eight special
     one-digit codes used to encode various common types of missing data:
 
-    | Identifier | Meaning                |
-    |------------|------------------------|
-    | 1          | None                   |
-    | 2          | Not Applicable         |
-    | 3          | Unspecified            |
-    | 4          | Unknown                |
-    | 5          | Custom                 |
-    | 6          | Structural or Internal |
-    | 7          | Error                  |
-    | 8          | Inherit                |
-
--   To illustrate the use of these values, suppose that there are two
-    tables, Person and Hat and that Person.hat\_id is a foreign key to
-    Hat.hat\_id.
-
-    -   If Person.hat\_id = 1 it means that the person currently has no
-        hat (and we know it) but that there is no reason that (s)he
-        couldn't wear one without invalidating other information in the
-        Person record.
-    -   If Person.hat\_id = 2 it means that because of some other
-        information in the Person record, it is logically inconsistent
-        for that Person to be associated with a hat. Changing the
-        hat\_id to a valid record would necessarily involve altering
-        some other data that indicates whether or not that record can be
-        associated with a hat. For instance, if Person.cremated is true,
-        Person.hat\_id may be set to 2.
-    -   If Person.hat\_id = 3 it means that the person may be associated
-        with a hat or may not be, but the current state is not known.
-        This is the usual state for fields of newly-inserted records. In
-        general, users should be promptly to complete "Unspecified"
-        fields when doing data entry.
-    -   If Person.hat\_id = 4 is similar to 3, but denotes the situation
-        in which extensive efforts have been expended to discover the
-        true state, but they have failed. Users should, in general, not
-        be prompted to complete "Unknown" fields since it is assumed
-        that discovering the proper information will be costly.
-    -   If Person.hat\_id = 5 it means that the Person is associated
-        with an object that cannot be properly represented by the Hat
-        table but which is felt, logically, to share some
-        characteristics of a hat. These records are difficult to process
-        automatically since the functionality required can not, by
-        definition, be expressed within the data model. Processing is
-        highly model-dependent but might involve, for instance,
-        generating output for all records with "Custom" identifiers and
-        sending them to human operators while all normal records and
-        processed, printed, and mailed separately. The Person.note field
-        can be used to describe the custom actions that are to be taken.
-        Extensive use of "Custom" should be taken as an indictment of
-        the data model.
-    -   If Person.hat\_id = 6 it means that it represents a value
-        required for these special values by referential integrity, but
-        which is meaningless. For instance, if Hat.color\_type\_id
-        refers to Color\_Type.color\_type\_id then Hat.color\_type\_id
-        should be 6 for Hat.hat\_id BETWEEN 1 and 8.
-    -   If Person.hat\_id = 7 it means that some sort of error has
-        occurred in the generation of the identifier. Like 5, this
-        should be rarely used.
-    -   If Person.hat\_id = 8 it means that, so far as applications are
-        concerned, the value of the field should be obtained from some
-        other part of the data model. For instance, if
-        Person.occupation\_id refers to Occupation.occupation\_id which
-        has a default hat stored in Occupation.hat\_id, then a value of
-        8 in Person.hat\_id indicates that the actual hat\_id for that
-        Person should be obtained from
-        Occupation[Person.occupation\_id].hat\_id. There is no standard
-        way of encoding the field or constant that should be used when
-        an 8 is encountered in the data; this is highly model-dependent.
+    | Identifier | Name                   | Meaning (Person.hat\_id)           |
+    |------------|------------------------| -----------------------------------|
+    | 1          | None                   | has no hat (and we know it)        |
+    | 2          | Not Applicable         | logically inconsistent to have hat |
+    | 3          | Unspecified            |                |
+    | 4          | Unknown                |                |
+    | 5          | Custom                 |                |
+    | 6          | Structural or Internal |                |
+    | 7          | Error                  |                |
+    | 8          | Inherit                |                |
 
 -   Some tables may require additional special codes, most frequently
     for different types of inheritance. They should be given 2- or
@@ -313,41 +255,6 @@ _Original authors: R. Robert Hentzel, Tim Hentzel_
         turkey\_pie\_id would be parent\_turkey\_pie\_id.
     -   The parent id of top-level entries should have their parent\_id
         set to the primary key.
-
-## Miscellaneous
-
--   True is to be represented as +1, false as 0. In particular, note
-    that Visual Basic takes true to be -1.
--   If (positive integer)-valued fields (that are not identifiers) need
-    to indicate various types of missing information, use the negated
-    single-digit codes for the ids (-3 is Unspecified, for example). If
-    integer-valued fields need this capability, implement and document a
-    model-specific system for doing so.
--   In all cases, minimize the use of NULL.
--   Whenever possible place SQL commands in stored procedures and call
-    the procedures from applications.
--   Usefully comment all SQL commands in applications that use
-    non-standard database extensions.
--   All data models should contain a table created as:
-    ```sql
-    CREATE TABLE Model_Version (
-        model VARCHAR(64) NOT NULL,
-        version VARCHAR(64) NOT NULL,
-        PRIMARY KEY (model)
-    )
-    ```
-
-    which is kept up-to-date with the current version number. This will
-    allow application programs to check that they have connected to a
-    model which will support the structures they with which they are
-    familiar.
-
--   In no case should entity names ever include spaces. Unless
-    absolutely necessary, table names should contain only alphanumeric
-    characters and underscores.
-
-## Documentation
-Not Available.
 
 ## Appendix A: Common Abbreviations/Acronyms
 Document the use of any abbreviation when used for naming
