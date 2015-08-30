@@ -1,6 +1,4 @@
-# Python Style Guide
-
-## Summary
+# Summary
 -   Python Language Rules
     -  Imports: Import only modules and only by name
        (no wildcard imports)
@@ -16,8 +14,8 @@
 -   Naming: *`foo_bar.py` not `foo-bar.py`
 -   When in doubt refer to Effective Python, PEP8, PyCharm or Clean Code
 
-## Python Language Rules
-### Imports
+# Python Language Rules
+## Imports
 
 Imports are always put at the top of the file, just after any module comments and `__doc__` strings and before module globals and constants. Imports should be grouped with the order being most generic to least generic:
 
@@ -47,20 +45,21 @@ Even if the module is in the same package, do not directly import the module wit
 ## Function Arguments
 TODO
 
-## Documentation
-Module vs class-level documentation.
-Doc tests
+## Python 3 Compatibility
+six vs. futures
 
 ## Python Magic
 Contextmanagers
 Magic methods
 
-## Python drawbacks
+# Documentation
+Module vs class-level documentation.
+Doc tests
+
+# Python drawbacks
 - The GIL
 - Use numpy
 
-## Python 3 Compatibility
-six vs. futures
 
 ## Unit tests
 
