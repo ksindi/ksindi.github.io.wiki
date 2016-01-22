@@ -1,5 +1,3 @@
-**Status: Proposal**
-
 > A universal convention supplies all of maintainability, clarity, consistency, and a foundation for 
 > good programming habits too. What it doesn't do is insist that you follow it against your will.
 > That's Python! [Tim Peters on comp.lang.python, 2001-06-16]
@@ -19,14 +17,6 @@ List of resources that advise on Python best practices, in order of relevance:
 - [Transforming Code into Beautiful, Idiomatic Python](https://www.youtube.com/watch?v=OSGv2VnC0go) [Video]
 - [Python Best Practice Patterns by Vladimir Keleshev](http://stevenloria.com/python-best-practice-patterns-by-vladimir-keleshev-notes/) [URL]
 - [Clean Code](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882/): In Java but still useful [Book]
-
-## Examples of Well Written Python Code
-
-Code repositories that make good use of the language:
-
-- [Chainer](https://github.com/pfnet/chainer)
-
-
 
 
 
